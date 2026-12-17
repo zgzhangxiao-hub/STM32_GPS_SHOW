@@ -1,0 +1,228 @@
+﻿
+=== U1 STM32F103C8T6  LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL
+    1 VBAT         -> 3V3                  {'Pin Number': '1'}
+    2 PC13-TAMPER-RTC -> PC13                 {'Pin Number': '2'}
+    3 PC14-OSC32_IN -> OSC32_IN             {'Pin Number': '3'}
+    4 PC15-OSC32_OUT -> OSC32_OUT            {'Pin Number': '4'}
+    5 PD0-OSC_IN   -> OSC_IN               {'Pin Number': '5'}
+    6 PD1-OSC_OUT  -> OSC_OUT              {'Pin Number': '6'}
+    7 NRST         -> NRST                 {'Pin Number': '7'}
+    8 VSSA         -> GND                  {'Pin Number': '8'}
+    9 VDDA         -> 3V3                  {'Pin Number': '9'}
+   10 PA0-WKUP     -> LIGHT_ADC            {'Pin Number': '10'}
+   11 PA1          -> BAT_ADC              {'Pin Number': '11'}
+   12 PA2          -> PA2                  {'Pin Number': '12'}
+   13 PA3          -> PA3                  {'Pin Number': '13'}
+   14 PA4          -> TFT_CS               {'Pin Number': '14'}
+   15 PA5          -> TFT_SCK              {'Pin Number': '15'}
+   16 PA6          -> PA6                  {'Pin Number': '16'}
+   17 PA7          -> TFT_MOSI             {'Pin Number': '17'}
+   18 PB0          -> TFT_DC               {'Pin Number': '18'}
+   19 PB1          -> TFT_RST              {'Pin Number': '19'}
+   20 PB2          -> PB2                  {'Pin Number': '20'}
+   21 PB10         -> I2C_2_SCL            {'Pin Number': '21'}
+   22 PB11         -> I2C_2_SDA            {'Pin Number': '22'}
+   23 VSS_1        -> GND                  {'Pin Number': '23'}
+   24 VDD_1        -> 3V3                  {'Pin Number': '24'}
+   25 PB12         -> VFD_CLK              {'Pin Number': '25'}
+   26 PB13         -> IR_OUT               {'Pin Number': '26'}
+   27 PB14         -> VFD_CS               {'Pin Number': '27'}
+   28 PB15         -> VFD_DA               {'Pin Number': '28'}
+   29 PA8          -> TFT_BL               {'Pin Number': '29'}
+   30 PA9          -> PA9                  {'Pin Number': '30'}
+   31 PA10         -> PA10                 {'Pin Number': '31'}
+   32 PA11         -> PA11                 {'Pin Number': '32'}
+   33 PA12         -> PA12                 {'Pin Number': '33'}
+   34 PA13         -> PA13                 {'Pin Number': '34'}
+   35 VSS_2        -> GND                  {'Pin Number': '35'}
+   36 VDD_2        -> 3V3                  {'Pin Number': '36'}
+   37 PA14         -> PA14                 {'Pin Number': '37'}
+   38 PA15         -> VFD_RST              {'Pin Number': '38'}
+   39 PB3          -> MPU_INT              {'Pin Number': '39'}
+   40 PB4          -> KEY1                 {'Pin Number': '40'}
+   41 PB5          -> KEY2                 {'Pin Number': '41'}
+   42 PB6          -> I2C_1_SCL            {'Pin Number': '42'}
+   43 PB7          -> I2C_1_SDA            {'Pin Number': '43'}
+   44 BOOT0        -> $1N34                {'Pin Number': '44'}
+   45 PB8          -> PB8                  {'Pin Number': '45'}
+   46 PB9          -> PB9                  {'Pin Number': '46'}
+   47 VSS_3        -> GND                  {'Pin Number': '47'}
+   48 VDD_3        -> 3V3                  {'Pin Number': '48'}
+
+=== R3 Res_0603 NC R0603
+    1 1            -> $1N34                {'Pin Number': '1'}
+    2 2            -> 3V3                  {'Pin Number': '2'}
+
+=== U2 MPU-6050  QFN-24_L4.0-W4.0-P0.50-BL-EP2.7
+    1 CLKIN        -> GND                  {'Pin Number': '1'}
+    2 NC           -> (NC)                 {'Pin Number': '2'}
+    3 NC           -> (NC)                 {'Pin Number': '3'}
+    4 NC           -> (NC)                 {'Pin Number': '4'}
+    5 NC           -> (NC)                 {'Pin Number': '5'}
+    6 AUX_DA       -> (NC)                 {'Pin Number': '6'}
+    7 AUX_CL       -> (NC)                 {'Pin Number': '7'}
+    8 VLOGIC       -> 3V3                  {'Pin Number': '8'}
+    9 AD0          -> $2N18                {'Pin Number': '9'}
+   10 REGOUT       -> $2N16                {'Pin Number': '10'}
+   11 FSYNC        -> GND                  {'Pin Number': '11'}
+   12 INT          -> MPU_INT              {'Pin Number': '12'}
+   13 VDD          -> 3V3                  {'Pin Number': '13'}
+   14 NC           -> (NC)                 {'Pin Number': '14'}
+   15 NC           -> (NC)                 {'Pin Number': '15'}
+   16 NC           -> (NC)                 {'Pin Number': '16'}
+   17 NC           -> (NC)                 {'Pin Number': '17'}
+   18 GND          -> GND                  {'Pin Number': '18'}
+   19 RESV         -> (NC)                 {'Pin Number': '19'}
+   20 CPOUT        -> $2N11                {'Pin Number': '20'}
+   21 RESV         -> (NC)                 {'Pin Number': '21'}
+   22 RESV         -> (NC)                 {'Pin Number': '22'}
+   23 SCL          -> I2C_2_SCL            {'Pin Number': '23'}
+   24 SDA          -> I2C_2_SDA            {'Pin Number': '24'}
+   25 EP           -> GND                  {'Pin Number': '25'}
+
+=== U3 BQ24074RGTR  QFN-16_L3.0-W3.0-P0.50-TL-EP1.7
+    1 TS           -> NTC_TS               {'Pin Number': '1'}
+    2 BAT          -> BAT+                 {'Pin Number': '2'}
+    3 BAT          -> BAT+                 {'Pin Number': '3'}
+    4 CE#          -> GND                  {'Pin Number': '4'}
+    5 EN2          -> EN2                  {'Pin Number': '5'}
+    6 EN1          -> GND                  {'Pin Number': '6'}
+    7 PGOOD#       -> $3N58                {'Pin Number': '7'}
+    8 VSS          -> GND                  {'Pin Number': '8'}
+    9 CHG#         -> CHG                  {'Pin Number': '9'}
+   10 OUT          -> VSYS                 {'Pin Number': '10'}
+   11 OUT          -> VSYS                 {'Pin Number': '11'}
+   12 ILIM         -> ILIM                 {'Pin Number': '12'}
+   13 IN           -> VIN                  {'Pin Number': '13'}
+   14 TMR          -> (NC)                 {'Pin Number': '14'}
+   15 ITERM        -> (NC)                 {'Pin Number': '15'}
+   16 ISET         -> ISET                 {'Pin Number': '16'}
+   17 EP           -> GND                  {'Pin Number': '17'}
+
+=== J1 TYPE-C-16PIN  USB-TYPE-C-SMD_C9900062935
+    1 GND          -> GND                  {'Pin Number': '1'}
+    2 VBUS         -> VBUS                 {'Pin Number': '2'}
+    3 CC1          -> CC1                  {'Pin Number': '3'}
+    4 DP1          -> (NC)                 {'Pin Number': '4'}
+    5 DN1          -> (NC)                 {'Pin Number': '5'}
+    6 SBU1         -> (NC)                 {'Pin Number': '6'}
+    7 VBUS         -> VBUS                 {'Pin Number': '7'}
+    8 GND          -> GND                  {'Pin Number': '8'}
+    9 GND          -> GND                  {'Pin Number': '9'}
+   10 VBUS         -> VBUS                 {'Pin Number': '10'}
+   11 CC2          -> CC2                  {'Pin Number': '11'}
+   12 DP2          -> (NC)                 {'Pin Number': '12'}
+   13 DN2          -> (NC)                 {'Pin Number': '13'}
+   14 SBU2         -> (NC)                 {'Pin Number': '14'}
+   15 VBUS         -> VBUS                 {'Pin Number': '15'}
+   16 GND          -> GND                  {'Pin Number': '16'}
+   17 EH           -> GND                  {'Pin Number': '17'}
+
+=== U4 DW01A  SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL
+    1 OD           -> OD                   {'Pin Number': '1'}
+    2 CSI          -> CSI                  {'Pin Number': '2'}
+    3 OC           -> OC                   {'Pin Number': '3'}
+    4 NC           -> (NC)                 {'Pin Number': '4'}
+    5 VDD          -> $4N1                 {'Pin Number': '5'}
+    6 VSS          -> B-                   {'Pin Number': '6'}
+
+=== Q1 FS8205A  SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR
+    1 S1           -> GND                  {'Pin Number': '1'}
+    2 D1/D2        -> DRAIN                {'Pin Number': '2'}
+    3 S2           -> B-                   {'Pin Number': '3'}
+    4 G2           -> OC                   {'Pin Number': '4'}
+    5 D1/D2        -> DRAIN                {'Pin Number': '5'}
+    6 G1           -> OD                   {'Pin Number': '6'}
+
+=== J2 PZ254R-11-02P  HDR-TH_2P-P2.54-H-M-W10.4
+    1 1            -> BAT+                 {'Pin Number': '1'}
+    2 2            -> B-                   {'Pin Number': '2'}
+
+=== J3 PZ254R-11-02P  HDR-TH_2P-P2.54-H-M-W10.4
+    1 1            -> NTC_TS               {'Pin Number': '1'}
+    2 2            -> GND                  {'Pin Number': '2'}
+
+=== U5 MT3608  SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL
+    1 SW           -> SW_NODE              {'Pin Number': '1'}
+    2 GND          -> GND                  {'Pin Number': '2'}
+    3 FB           -> FB                   {'Pin Number': '3'}
+    4 EN           -> VSYS                 {'Pin Number': '4'}
+    5 IN           -> VSYS                 {'Pin Number': '5'}
+    6 NC           -> (NC)                 {'Pin Number': '6'}
+
+=== U6 AMS1117-3.3  SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR
+    1 ADJ(GND)     -> GND                  {'Pin Number': '1'}
+    2 VOUT         -> 3V3                  {'Pin Number': '2'}
+    3 VIN          -> 5V                   {'Pin Number': '3'}
+    4 VOUT         -> 3V3                  {'Pin Number': '4'}
+
+=== C50 CL10A106KP8NNNC 10uF C0603
+    1 1            -> 5V                   {'Pin Number': '1'}
+    2 2            -> GND                  {'Pin Number': '2'}
+
+=== C51 CL10B104KB8NNNC 100nF C0603
+    1 1            -> 5V                   {'Pin Number': '1'}
+    2 2            -> GND                  {'Pin Number': '2'}
+
+=== U10 BX-SH1.0-6PWT  CONN-SMD_6P-P1.00_BX-SH1.0-6PWT
+    1 1            -> GND                  {'Pin Number': '1'}
+    2 2            -> 5V                   {'Pin Number': '2'}
+    3 3            -> GPS_RX               {'Pin Number': '3'}
+    4 4            -> GPS_TX               {'Pin Number': '4'}
+    5 5            -> I2C_1_SCL            {'Pin Number': '5'}
+    6 6            -> I2C_1_SDA            {'Pin Number': '6'}
+    7 7            -> GND                  {'Pin Number': '7'}
+    8 8            -> GND                  {'Pin Number': '8'}
+
+=== U7 SHT40-AD1B with pin  SENSORM-SMD_SHT40-AD1B
+    1 SDA          -> I2C_1_SDA            {'Pin Number': '1'}
+    2 SCL          -> I2C_1_SCL            {'Pin Number': '2'}
+    3 VDD          -> 3V3                  {'Pin Number': '3'}
+    4 VSS          -> GND                  {'Pin Number': '4'}
+    5 EP           -> GND                  {'Pin Number': '5'}
+
+=== U8 VS1838B  OPTO-TH_VS1838B
+    1 OUT          -> IR_OUT               {'Pin Number': '1'}
+    2 GND          -> GND                  {'Pin Number': '2'}
+    3 VCC          -> 3V3                  {'Pin Number': '3'}
+
+=== U9 AT24C32E-SSHM-B_C1349413  SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL
+    1 A0           -> GND                  {'Pin Number': '1'}
+    2 A1           -> GND                  {'Pin Number': '2'}
+    3 A2           -> GND                  {'Pin Number': '3'}
+    4 GND          -> GND                  {'Pin Number': '4'}
+    5 SDA          -> I2C_1_SDA            {'Pin Number': '5'}
+    6 SCL          -> I2C_1_SCL            {'Pin Number': '6'}
+    7 WP           -> GND                  {'Pin Number': '7'}
+    8 VCC          -> 3V3                  {'Pin Number': '8'}
+
+=== LCD2 HS20S010B  LCD-TH_HS20S010B
+    1 GND          -> GND                  {'Pin Number': '1'}
+    2 VCC          -> 3V3                  {'Pin Number': '2'}
+    3 CLK          -> TFT_SCK              {'Pin Number': '3'}
+    4 SDA          -> TFT_MOSI             {'Pin Number': '4'}
+    5 RES          -> TFT_RST              {'Pin Number': '5'}
+    6 DC           -> TFT_DC               {'Pin Number': '6'}
+    7 CS1          -> TFT_CS               {'Pin Number': '7'}
+    8 BLK          -> TFT_BL               {'Pin Number': '8'}
+    9 FSO          -> (NC)                 {'Pin Number': '9'}
+   10 FCS          -> 3V3                  {'Pin Number': '10'}
+   11 VCC          -> 3V3                  {'Pin Number': '11'}
+   12 GND          -> GND                  {'Pin Number': '12'}
+   13 BLK          -> TFT_BL               {'Pin Number': '13'}
+   14 FCS          -> 3V3                  {'Pin Number': '14'}
+   15 FSO          -> (NC)                 {'Pin Number': '15'}
+   16 CLK          -> TFT_SCK              {'Pin Number': '16'}
+   17 SDA          -> TFT_MOSI             {'Pin Number': '17'}
+   18 DC           -> TFT_DC               {'Pin Number': '18'}
+   19 RES          -> TFT_RST              {'Pin Number': '19'}
+   20 CS1          -> TFT_CS               {'Pin Number': '20'}
+
+=== J9 PZ254R-11-07P  HDR-TH_7P-P2.54-H-M-W10.4
+    1 1            -> GND                  {'Pin Number': '1'}
+    2 2            -> 5V                   {'Pin Number': '2'}
+    3 3            -> 5V                   {'Pin Number': '3'}
+    4 4            -> VFD_RST              {'Pin Number': '4'}
+    5 5            -> VFD_CS               {'Pin Number': '5'}
+    6 6            -> VFD_CLK              {'Pin Number': '6'}
+    7 7            -> VFD_DA               {'Pin Number': '7'}

@@ -1,0 +1,218 @@
+﻿{
+    "success":  true,
+    "result":  [
+                   {
+                       "type":  "warn",
+                       "rule":  "SHOWDANDLING",
+                       "primitives":  [
+                                          {
+                                              "primitiveId":  "586fb8b049b19e11",
+                                              "sheet":  "6de019cfc8761e7e",
+                                              "name":  "$1N85"
+                                          }
+                                      ]
+                   },
+                   {
+                       "type":  "warn",
+                       "rule":  "SHOWDANDLING",
+                       "primitives":  [
+                                          {
+                                              "primitiveId":  "f986079f8fc4b71a",
+                                              "sheet":  "6de019cfc8761e7e",
+                                              "name":  "$1N81"
+                                          }
+                                      ]
+                   },
+                   {
+                       "type":  "warn",
+                       "rule":  "SHOWDANDLING",
+                       "primitives":  [
+                                          {
+                                              "primitiveId":  "bb9a71e0d2d79bc1",
+                                              "sheet":  "6de019cfc8761e7e",
+                                              "name":  "$1N82"
+                                          }
+                                      ]
+                   },
+                   {
+                       "type":  "warn",
+                       "rule":  "SHOWDANDLING",
+                       "primitives":  [
+                                          {
+                                              "primitiveId":  "99246c104951a14d",
+                                              "sheet":  "6de019cfc8761e7e",
+                                              "name":  "$1N47"
+                                          }
+                                      ]
+                   },
+                   {
+                       "type":  "warn",
+                       "rule":  "SHOWDANDLING",
+                       "primitives":  [
+                                          {
+                                              "primitiveId":  "c7560d62139ff612",
+                                              "sheet":  "6de019cfc8761e7e",
+                                              "name":  "$1N46"
+                                          }
+                                      ]
+                   },
+                   {
+                       "type":  "warn",
+                       "rule":  "SHOWDANDLING",
+                       "primitives":  [
+                                          {
+                                              "primitiveId":  "99f3bdabddaa50b2",
+                                              "sheet":  "6de019cfc8761e7e",
+                                              "name":  "$1N86"
+                                          }
+                                      ]
+                   },
+                   {
+                       "type":  "warn",
+                       "rule":  "ATTRMATCHCODE",
+                       "primitives":  [
+                                          {
+                                              "primitiveId":  "ba7bbaa09517b32e",
+                                              "sheet":  "6de019cfc8761e7e",
+                                              "name":  "X1($1I8)"
+                                          },
+                                          {
+                                              "primitiveId":  "5b8626309067c526",
+                                              "sheet":  "297ecf40207f5681",
+                                              "name":  "R20($3I15)"
+                                          },
+                                          {
+                                              "primitiveId":  "a93930ffae3a6d29",
+                                              "sheet":  "297ecf40207f5681",
+                                              "name":  "R21($3I16)"
+                                          },
+                                          {
+                                              "primitiveId":  "fa8b86280e3b52a1",
+                                              "sheet":  "297ecf40207f5681",
+                                              "name":  "R22($3I17)"
+                                          },
+                                          {
+                                              "primitiveId":  "86b3763302f8adeb",
+                                              "sheet":  "297ecf40207f5681",
+                                              "name":  "R23($3I18)"
+                                          },
+                                          {
+                                              "primitiveId":  "302a29502e54f454",
+                                              "sheet":  "297ecf40207f5681",
+                                              "name":  "R25($3I19)"
+                                          },
+                                          {
+                                              "primitiveId":  "d02c34ed8bb50e05",
+                                              "sheet":  "297ecf40207f5681",
+                                              "name":  "R26($3I20)"
+                                          },
+                                          {
+                                              "primitiveId":  "abd0b3ad191f53f3",
+                                              "sheet":  "297ecf40207f5681",
+                                              "name":  "R27($3I21)"
+                                          },
+                                          {
+                                              "primitiveId":  "79464594b9c132cf",
+                                              "sheet":  "32bc98d7ca87b823",
+                                              "name":  "R30($4I6)"
+                                          },
+                                          {
+                                              "primitiveId":  "68f2a4ebebb05905",
+                                              "sheet":  "32bc98d7ca87b823",
+                                              "name":  "R31($4I8)"
+                                          },
+                                          {
+                                              "primitiveId":  "87b3e60850a94a20",
+                                              "sheet":  "32bc98d7ca87b823",
+                                              "name":  "R32($4I10)"
+                                          },
+                                          {
+                                              "primitiveId":  "b3d7080434b5f79a",
+                                              "sheet":  "32bc98d7ca87b823",
+                                              "name":  "R33($4I11)"
+                                          },
+                                          {
+                                              "primitiveId":  "aef2fca786315f58",
+                                              "sheet":  "cc70fde71396601a",
+                                              "name":  "R40($5I6)"
+                                          },
+                                          {
+                                              "primitiveId":  "cde60b71ac3b7810",
+                                              "sheet":  "cc70fde71396601a",
+                                              "name":  "R41($5I7)"
+                                          },
+                                          {
+                                              "primitiveId":  "ee8cd31dccb8878a",
+                                              "sheet":  "cc70fde71396601a",
+                                              "name":  "R42($5I15)"
+                                          },
+                                          {
+                                              "primitiveId":  "5f3cadead3c587f4",
+                                              "sheet":  "cc70fde71396601a",
+                                              "name":  "D3($5I16)"
+                                          },
+                                          {
+                                              "primitiveId":  "0112c811c2eaeda6",
+                                              "sheet":  "7880d7521f5feb0f",
+                                              "name":  "R8($6I14)"
+                                          },
+                                          {
+                                              "primitiveId":  "bc9d99b63dd9135e",
+                                              "sheet":  "7880d7521f5feb0f",
+                                              "name":  "R9($6I15)"
+                                          },
+                                          {
+                                              "primitiveId":  "fa148e516214bfb9",
+                                              "sheet":  "f732ea38591b818e",
+                                              "name":  "U7($7I2)"
+                                          },
+                                          {
+                                              "primitiveId":  "7009e052d11be5a6",
+                                              "sheet":  "f732ea38591b818e",
+                                              "name":  "R54($7I4)"
+                                          },
+                                          {
+                                              "primitiveId":  "f92c6fcac0895cab",
+                                              "sheet":  "f732ea38591b818e",
+                                              "name":  "R55($7I5)"
+                                          },
+                                          {
+                                              "primitiveId":  "5dbc29f96ab7d94e",
+                                              "sheet":  "f732ea38591b818e",
+                                              "name":  "R56($7I6)"
+                                          },
+                                          {
+                                              "primitiveId":  "561fa7fb15db9131",
+                                              "sheet":  "2c41c2505bc93dd3",
+                                              "name":  "SW2($8I2)"
+                                          },
+                                          {
+                                              "primitiveId":  "8b14e72169c2c288",
+                                              "sheet":  "2c41c2505bc93dd3",
+                                              "name":  "SW3($8I3)"
+                                          },
+                                          {
+                                              "primitiveId":  "1e236611d9646425",
+                                              "sheet":  "2c41c2505bc93dd3",
+                                              "name":  "U9($8I5)"
+                                          },
+                                          {
+                                              "primitiveId":  "4255e5a9ef3f4b67",
+                                              "sheet":  "2c41c2505bc93dd3",
+                                              "name":  "R60($8I6)"
+                                          },
+                                          {
+                                              "primitiveId":  "667e062980cad5bf",
+                                              "sheet":  "2c41c2505bc93dd3",
+                                              "name":  "R61($8I7)"
+                                          },
+                                          {
+                                              "primitiveId":  "ebc48d12e9c88115",
+                                              "sheet":  "2c41c2505bc93dd3",
+                                              "name":  "R62($8I11)"
+                                          }
+                                      ]
+                   }
+               ],
+    "windowId":  "4c9818b7-a176-4e53-bf37-9a03199facaf"
+}
